@@ -9,8 +9,16 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        background: "#FFF9F1",
+        primary: "#3A2418", // Dark chocolate brown
+        secondary: "#A96519", // Caramel
+        accent: "#C99145", // Gold
+        muted: "#6D3E20", // Medium brown
+        border: "#EAD8C6", // Light border
+        card: "#FFFFFF",
+      },
+      fontFamily: {
+        cairo: ["var(--font-cairo)"],
       },
     },
   },
